@@ -1,5 +1,5 @@
 {
- "key": "f421dfd5",
+ "key": "adfcddd6",
  "stars": 5,
  "contributions": 201,
  "repos": 15,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
