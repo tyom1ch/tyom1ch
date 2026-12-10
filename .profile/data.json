@@ -1,7 +1,7 @@
 {
- "key": "a7afd2ac",
+ "key": "c2a6c0cc",
  "stars": 5,
- "contributions": 203,
+ "contributions": 206,
  "repos": 15,
  "followers": 1,
  "languages": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 10,
     "today": true
    },
@@ -140,10 +140,47 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 5
  },
  "pins": [
+  {
+   "name": "PicoRL78",
+   "url": "https://github.com/tyom1ch/PicoRL78",
+   "text": "Fault injection Renesas RL78 tool",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ccdcam",
+   "url": "https://github.com/tyom1ch/ccdcam",
+   "text": "Open-source CCD camcorder filter for Android. Live GLSL shader: vertical highlight smear, chroma noise, scanlines, warm grade. Free alt to Dazz Cam.",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-application",
+    "ccd",
+    "glsl",
+    "open-source",
+    "retro-camera",
+    "sony-handycam",
+    "video-effects",
+    "video-processing"
+   ]
+  },
+  {
+   "name": "wled-matrix-mapper",
+   "url": "https://github.com/tyom1ch/wled-matrix-mapper",
+   "text": "Browser-based WLED LED matrix mapper using camera calibration.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
   {
    "name": "edwic-dash-alpha",
    "url": "https://github.com/tyom1ch/edwic-dash-alpha",
@@ -156,15 +193,6 @@
     "home-automation",
     "mqtt-client"
    ]
-  },
-  {
-   "name": "PicoRL78",
-   "url": "https://github.com/tyom1ch/PicoRL78",
-   "text": "Fault injection Renesas RL78 tool",
-   "fork": false,
-   "stars": 1,
-   "language": "Python",
-   "topics": []
   }
  ],
  "all": [
